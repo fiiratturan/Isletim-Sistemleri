@@ -1,2 +1,2 @@
-module B201210308 {
+module deadlock {
 }
