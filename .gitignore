@@ -1,0 +1,25 @@
+# Java derleme çıktıları
+bin/
+out/
+target/
+build/
+*.class
+*.jar
+!**/lib/*.jar
+
+# Eclipse
+.metadata/
+.settings/
+.recommenders/
+*.launch
+.loadpath
+RemoteSystemsTempFiles/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
